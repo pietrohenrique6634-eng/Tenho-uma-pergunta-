@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pergunta pro Nic</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: url('https://thumbs.dreamstime.com/b/cute-3d-guy-offers-you-rose-13222460.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px #000;
+  }
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+  button {
+    padding: 15px 25px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 10px;
+    background-color: #ff4d4d;
+    color: white;
+    transition: 0.3s;
+  }
+  button:hover {
+    background-color: #ff1a1a;
+  }
+</style>
+</head>
+<body>
+<h1>Quer namorar comigo? 💖</h1>
+<button onclick="naoClick()">Não </button>
+<button onclick="simClick()">Sim </button>
+
+<script>
+  function naoClick() {
+    alert("Ops, não vai dar 😏... mas continua tentando!");
+  }
+
+  function simClick() {
+    document.body.innerHTML = "<h1>Parabéns, agora você é oficialmente meu namorado >:) vai ter Q me aturar agora</h1>";
+  }
+</script>
+</body>
+</html>
